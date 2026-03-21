@@ -1,0 +1,9 @@
+# Data Manipulation
+pandas>=2.0.0
+
+# Database Connectivity and ORM
+SQLAlchemy>=2.0.0
+pyodbc>=4.0.35
+
+# Date and Time utilities (usually part of stdlib, but listed if specific backports needed)
+python-dateutil>=2.8.2
